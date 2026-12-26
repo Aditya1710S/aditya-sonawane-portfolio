@@ -18,7 +18,7 @@ npm run preview
 | Education and certifications (add `link:` for credentials) | `src/data/experience.js` |
 | Skills (including the n8n group) | `src/data/skills.js` |
 | Project descriptions, categories, tech, featured flag, live URLs | `src/data/projects.js` (key = exact repo name) |
-| Photo / resume | replace `public/profile.jpg` and `public/Aditya_Sonawane_Resume.pdf` |
+| Photo / resume | replace `public/profile.jpg` and `public/final cv.pdf` |
 
 Repos are fetched automatically from GitHub with pagination. Repos not in `projects.js` still appear, with categories guessed from name, description, language and topics. If the API is unreachable (rate limit), a saved list is shown.
 
